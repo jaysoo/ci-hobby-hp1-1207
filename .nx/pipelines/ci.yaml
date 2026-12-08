@@ -47,6 +47,9 @@ workflows:
     env:
       NODE_VERSION: '24'
     steps:
+      - name: Slow step
+        script: |
+          for i in $(seq 1 5); do echo "minute $i"; sleep 60; done
       # From .github/workflows/ci.yml (job main)
       - name: 'Check formatting'
         script: |
