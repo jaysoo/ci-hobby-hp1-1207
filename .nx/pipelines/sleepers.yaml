@@ -1,0 +1,156 @@
+triggers:
+  pull-requests:
+    event: PR
+    branches: ['main']
+
+workflows:
+  s-01:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-02:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-03:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-04:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-05:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-06:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-07:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-08:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-09:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-10:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-11:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-12:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-13:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-14:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-15:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-16:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-17:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-18:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-19:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-20:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-21:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-22:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-23:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-24:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
+  s-25:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: |
+          for i in $(seq 1 20); do echo "tick $i"; sleep 30; done
