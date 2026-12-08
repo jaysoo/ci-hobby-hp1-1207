@@ -1,0 +1,106 @@
+triggers:
+  pull-requests:
+    event: PR
+    branches: ['main']
+
+workflows:
+  j-01:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-02:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-03:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-04:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-05:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-06:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-07:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-08:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-09:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-10:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-11:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-12:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-13:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-14:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-15:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-16:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-17:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-18:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-19:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
+  j-20:
+    runs-on: linux-small-js
+    steps:
+      - name: Work
+        script: sleep 2
