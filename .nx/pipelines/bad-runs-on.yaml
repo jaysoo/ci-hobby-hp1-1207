@@ -1,0 +1,11 @@
+triggers:
+  pull-requests:
+    event: PR
+    branches: ['main']
+
+workflows:
+  nope:
+    runs-on: linux-nope-js
+    steps:
+      - name: Hi
+        script: echo hi
