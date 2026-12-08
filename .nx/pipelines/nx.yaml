@@ -1,0 +1,11 @@
+triggers:
+  pull-requests:
+    event: PR
+    branches: ['main']
+
+workflows:
+  nx:
+    runs-on: linux-medium-js
+    steps:
+      - name: Nx affected
+        script: npx nx affected -t lint test build
